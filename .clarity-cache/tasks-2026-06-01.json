@@ -1,0 +1,17 @@
+{
+  "week_start": "2026-06-01",
+  "total_tasks": 0,
+  "completed": 0,
+  "completion_rate": 0.0,
+  "by_category": {
+    "financial": {"total": 0, "completed": 0, "moved": 0},
+    "personal": {"total": 0, "completed": 0, "moved": 0},
+    "communication": {"total": 0, "completed": 0, "moved": 0},
+    "work": {"total": 0, "completed": 0, "moved": 0},
+    "admin": {"total": 0, "completed": 0, "moved": 0}
+  },
+  "zero_completion_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+  "most_avoided_category": "",
+  "high_move_count": 0,
+  "notes": "No task activity in this window: the only items in the account are unchecked Todoist onboarding tutorials (added 2026-04-13, due dates in mid-April or no due date), and the completed-tasks API returned zero completions between 2026-06-01 and 2026-06-08. No tasks were due, completed, or moved in the target week."
+}

@@ -1,0 +1,21 @@
+{
+  "week_start": "2026-06-01",
+  "total_spend": 0.00,
+  "spend_vs_budget_pct": 0.0,
+  "by_category": {
+    "food_delivery": 0.00,
+    "groceries": 0.00,
+    "dining_out": 0.00,
+    "transport": 0.00,
+    "subscriptions": 0.00,
+    "shopping": 0.00,
+    "health": 0.00,
+    "fitness": 0.00,
+    "housing": 0.00,
+    "other": 0.00
+  },
+  "high_spend_categories": [],
+  "stress_signals": [],
+  "transaction_count": 0,
+  "notes": "data/transactions.csv contains no rows for this week — its only records span 2026-04-07 to 2026-04-13 (a different, prior week). No spend data is available to compute spend_vs_budget_pct for 2026-06-01; reported as a flat 0 rather than a misleading comparison against an unrelated baseline. This is a data-coverage gap, not a zero-spend week."
+}

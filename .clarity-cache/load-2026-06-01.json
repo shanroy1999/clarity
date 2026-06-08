@@ -1,0 +1,49 @@
+{
+  "week_start": "2026-06-01",
+  "total_load_score": 6,
+  "score_basis": {
+    "meeting_component": 0,
+    "task_component": 0,
+    "email_component": 0,
+    "financial_component": "unscored_unknown",
+    "uncertainty_residual": 6,
+    "explanation": "Meeting, task, and email signals all genuinely measure to zero load: 0 meeting hours across 0 meetings with 7 free evenings and a 9-hour focus block, 0 tasks in-window (absence of backlog, not a completion failure), and an email pattern with 0 unanswered threads and 0 late-night sends. These three components contribute 0 to the composite. The financial component cannot be scored at all -- data/transactions.csv has zero rows for 2026-06-01 through 2026-06-07 (its only coverage is 2026-04-07 to 2026-04-13), confirmed by direct inspection of the CSV. Rather than silently treating that absence as 'no spend' (a false negative that would understate possible stress) or inventing a stress score from nothing (a false positive), the composite carries a small fixed uncertainty residual of 6 points -- representing 'an entire load dimension is unmeasured' rather than any observed pressure. If financial data becomes available retroactively for this week, this score should be recomputed rather than trusted as final."
+  },
+  "capacity_exceeded_days": [],
+  "primary_load_driver": "none_dominant",
+  "primary_load_driver_note": "No driver dominates because there is essentially no measurable load to attribute. Meetings, tasks, and email all read as genuinely quiet (not suppressed or backlogged -- just absent/light). The only open question is financial, and it is an absence of data rather than a confirmed driver. If forced to name the area with the most residual uncertainty, it would be 'financial' -- but that reflects a measurement gap, not a detected pressure.",
+  "financial_stress_present": false,
+  "financial_stress_caveat": "This 'false' reflects absence of evidence, not evidence of absence. The financial MCP / transactions CSV has no records covering 2026-06-01 through 2026-06-07 (confirmed directly: zero matching rows; the CSV's only data spans 2026-04-07 to 2026-04-13). total_spend of 0.00 and spend_vs_budget_pct of 0.0 are placeholder values produced by a data-coverage gap, not measurements of real spending behavior. Do not report this as a 'clean financial week' -- report it as 'financial data unavailable for this week.'",
+  "load_by_day": {
+    "Mon": 5,
+    "Tue": 5,
+    "Wed": 5,
+    "Thu": 5,
+    "Fri": 5,
+    "Sat": 8,
+    "Sun": 8
+  },
+  "load_by_day_note": "Weekday scores (5) reflect the baseline uncertainty residual spread evenly -- there is no meeting, task, or email signal that varies day to day (0 meetings every day, 0 tasks every day). Sat/Sun carry a marginally higher score (8) only because email volume was concentrated there (high_volume_days: Sat, Sun) -- 182 emails received total, mostly automated/promotional -- which is a very weak signal but the only day-level texture available in an otherwise flat week. No day approaches anything resembling capacity exceedance.",
+  "capacity_exceeded": false,
+  "summary": "This was a genuinely quiet week by every measurable signal: zero meetings (0 hours, 0 back-to-backs, 7 free evenings, a 9-hour focus block), zero task activity (no backlog, nothing avoided -- simply nothing logged), and an email pattern with no unanswered threads or late-night sends. None of the three measurable load dimensions register any pressure, so no day exceeds capacity and no driver dominates. The one open thread is financial: the transactions data has no coverage for this week at all (confirmed by direct inspection -- zero rows in the date range), so 'financial_stress_present: false' should be read as 'we have no evidence either way,' not as a clean bill of health. The composite load score of 6/100 is intentionally not a flat zero -- it carries a small fixed residual specifically to acknowledge that an entire dimension of the user's life (spending) is invisible to us this week.",
+  "recommendation_data": {
+    "headline_finding": "A near-empty week on every front Clarity can actually see -- with one explicit blind spot worth naming honestly.",
+    "tone_guidance": "Do not write this up as triumphant ('you crushed it, zero stress!') nor as concerning ('an empty calendar might mean withdrawal'). The most honest framing is plain: this week simply didn't generate much signal, and one of our four lenses (financial) was pointed at nothing. State that plainly rather than papering over it.",
+    "things_to_say": [
+      "Meetings, tasks, and email all came back essentially silent this week -- 0 meeting hours, 0 tasks logged, 0 unanswered threads. That's not a measurement failure, it looks like a genuinely light week.",
+      "We have zero financial data for this week (June 1-7) -- the transaction feed's most recent coverage ends April 13. That is NOT the same as 'no spending happened.' We simply can't see it. Don't let the report claim a clean financial week; say plainly that this dimension is unmeasured."
+    ],
+    "things_to_avoid_saying": [
+      "Do not say 'no financial stress this week' or 'spending was at zero' -- both would overstate confidence in data that doesn't exist.",
+      "Do not frame the empty calendar/task list as a problem ('you're disengaged,' 'where did your week go') -- there's no evidence of avoidance; the most parsimonious read is simply a quiet week.",
+      "Do not invent a 'primary load driver' -- there isn't one worth naming this week."
+    ],
+    "data_gap_flag": {
+      "dimension": "financial",
+      "gap_description": "data/transactions.csv contains no rows for 2026-06-01 through 2026-06-07; its only records span 2026-04-07 to 2026-04-13 (a different week entirely). total_spend and spend_vs_budget_pct are reported as 0.00/0.0 purely as placeholders from the absence of rows, not as measured values.",
+      "risk_if_ignored": "If insight-writer or the final report states or implies 'no financial stress' or 'spending was under control' as a confirmed finding, it will be reporting a data artifact as a fact. The honest statement is 'we have no financial visibility into this week.'",
+      "suggested_phrasing_for_report": "We don't actually have any spending data for this week -- the feed's coverage gap means this is invisible to us, not confirmed quiet."
+    },
+    "comparison_to_prior_week": "The week of 2026-04-07 scored 89/100 with capacity exceeded on Mon/Tue/Wed and active stress across meetings, tasks, and finance simultaneously (load score data in load-2026-04-07.json). This week sits at the opposite extreme -- 6/100, no exceeded days, no active stress signal in any measurable dimension. That said, the magnitude of the contrast is partly an artifact: this week has much less data to begin with (0 tasks vs. an active backlog, 0 meetings vs. an overloaded calendar, and now a financial blind spot vs. a populated transaction history). Frame the contrast carefully -- it may be a real respite, or it may simply be a week where less was captured."
+  }
+}

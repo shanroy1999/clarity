@@ -1,0 +1,47 @@
+{
+  "week_start": "2026-06-01",
+  "patterns_detected": [],
+  "no_patterns_detected": true,
+  "week_classification": "recovery_period",
+  "summary": "This week shows a genuine low-load period with zero meetings, zero active tasks, zero boundary violations, and zero late-night work sends. Email volume is high (182 received) but fully managed with zero unanswered threads and minimal unread count. This represents a complete break from the depletion_cascade, avoidance_loop, and boundary_erosion patterns observed 8 weeks prior.",
+  "signal_analysis": {
+    "calendar": {
+      "interpretation": "Zero meeting hours, 7 free evenings, 9-hour longest focus block — indicates either planned vacation/break or intentional work reduction. No overload days.",
+      "change_from_prior": "Prior week had 14 meeting hours and only 1 free evening. This week eliminated meeting burden entirely."
+    },
+    "tasks": {
+      "interpretation": "Zero tasks across all categories. This differs from the prior week's avoidance pattern (tasks present but repeatedly deferred) — this week shows genuine task absence rather than avoidance.",
+      "change_from_prior": "Prior week had 11 tasks with 18% completion and clear 'personal' category avoidance. This week has no tasks to avoid."
+    },
+    "email": {
+      "interpretation": "High raw volume (182 emails) but 182/7 = 26 per day, majority automated/promotional. Zero unanswered human threads, only 3 unread, zero late-night sends. Email management healthy and sustainable.",
+      "change_from_prior": "Prior week had 147 emails, 94 unread, 11 unanswered threads, 4 late-night sends — all indicators of overwhelm. This week shows controlled engagement."
+    },
+    "finance": {
+      "interpretation": "Data gap — financial CSV has no transactions for this period (coverage ends 2026-04-13). Cannot assess spend patterns.",
+      "change_from_prior": "Prior week had $340.57 spend with food_delivery as highest category. No comparable data this week."
+    }
+  },
+  "prior_patterns_status": {
+    "note": "Prior analysis (2026-04-07) identified three LOW-severity patterns, each with historical_frequency=1. This week does NOT continue those patterns.",
+    "depletion_cascade": {
+      "reason_not_detected": "No overload days, no back-to-back meetings, no zero-completion task days. The pattern required meeting-driven task collapse — this week has neither meetings nor tasks.",
+      "historical_frequency_reset": "Remain at 1 (observation from 8 weeks ago). An 8-week gap with zero pattern recurrence is a discontinuation, not continuation."
+    },
+    "avoidance_loop": {
+      "reason_not_detected": "No tasks present. Prior pattern was characterized by tasks being repeatedly moved/deferred. Zero task activity is absence, not avoidance.",
+      "historical_frequency_reset": "Remain at 1. Cannot have an avoidance loop without tasks to avoid."
+    },
+    "boundary_erosion": {
+      "reason_not_detected": "Zero late-night sends, zero boundary-violating meetings (only 1 auto-generated event), all 7 evenings free. This is the inverse of the pattern observed 8 weeks ago.",
+      "historical_frequency_reset": "Remain at 1. This week shows healthy boundary maintenance, not erosion."
+    }
+  },
+  "analysis_confidence": "low",
+  "confidence_reasoning": "Only 2 total snapshots available (this one + 1 prior snapshot 8 weeks ago). No rolling 4-week window for cross-week trend analysis. Financial data has a confirmed gap. The prior snapshot was high-load; this one is low-load — the discontinuity is clear but confidence in distinguishing vacation from pattern-break is limited without more baseline data. High-volume promotional email (Sat/Sun spikes) noted but not flagged as a signal — genuine human engagement is zero.",
+  "recommendations_for_frontend": {
+    "narrative_focus": "Honest observation: this week looks like a genuine break or vacation. Celebrate the recovery rather than hunting for hidden patterns.",
+    "flag_for_user": false,
+    "follow_up_question": "When the workload returns, watch for whether the prior patterns (depletion, avoidance, boundary erosion) resume or if the recovery period has reset behavior."
+  }
+}
