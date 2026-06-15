@@ -1,0 +1,21 @@
+{
+  "week_start": "2026-06-08",
+  "source": "todoist",
+  "total_tasks": 14,
+  "completion_rate": 0.0,
+  "tasks_by_category": {
+    "admin": 14
+  },
+  "most_avoided_category": "admin",
+  "overdue_tasks": 3,
+  "zero_completion_days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "notes": "Only Todoist tutorial/onboarding tasks found. No user-created tasks. Platform appears unused."
+}

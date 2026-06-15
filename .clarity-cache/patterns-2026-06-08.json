@@ -1,0 +1,112 @@
+{
+  "week_start": "2026-06-08",
+  "patterns_detected": [
+    {
+      "type": "financial_stress_spiral",
+      "severity": "HIGH",
+      "evidence": [
+        "Checking balance critically low at $59.01",
+        "Two Goldman Sachs transfers declined in same week",
+        "Credit score negatively impacted this week",
+        "Advance tax deadline imminent on 2026-06-15 with no payment signal",
+        "Spend at 105% of budget ($1,122.49) driven by housing and shopping",
+        "18 financial alert emails \u2014 highest actionable category",
+        "3 new bank accounts opened this week (Ally Bank, AmEx, Marcus) \u2014 likely emergency liquidity seeking",
+        "Prior week: financial tasks completed 0, moved 3 times \u2014 avoidance pattern precedes crisis"
+      ],
+      "days_affected": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "historical_frequency": 2,
+      "weeks_consecutive": 1
+    },
+    {
+      "type": "avoidance_loop",
+      "severity": "HIGH",
+      "evidence": [
+        "14 admin tasks, 0 completed \u2014 0.0% completion rate across all 7 days",
+        "All 7 days are zero-completion days",
+        "Prior week: financial tasks moved 3x, personal moved 4x, completion rate 18%",
+        "Pattern of deferral consistent across both measured weeks: high task count, near-zero output"
+      ],
+      "days_affected": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "historical_frequency": 2,
+      "weeks_consecutive": 2
+    },
+    {
+      "type": "social_withdrawal",
+      "severity": "HIGH",
+      "evidence": [
+        "Zero personal emails sent all week",
+        "201 emails received, 45 unread \u2014 inbox active but outreach completely absent",
+        "Prior week: personal tasks 0 completed, moved 4 times",
+        "Job rejection received with no observable follow-up signal",
+        "New apartment move with no personal communication initiated"
+      ],
+      "days_affected": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "historical_frequency": 2,
+      "weeks_consecutive": 2
+    },
+    {
+      "type": "life_transition_overload",
+      "severity": "HIGH",
+      "evidence": [
+        "New apartment move: package concierge registered, $418 rent paid to Fairlawn",
+        "New ISP service activated (Xfinity)",
+        "New bank account opened (Ally Bank) while main checking at $59.01",
+        "Job rejection mid-transition (Handshake, Jun 12)",
+        "Tax deadline Jun 15 falls during move \u2014 deadline convergence",
+        "0% task completion during week requiring high admin throughput (move, taxes, financial setup)"
+      ],
+      "days_affected": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "historical_frequency": 1,
+      "weeks_consecutive": 1
+    },
+    {
+      "type": "boundary_erosion",
+      "severity": "LOW",
+      "evidence": [
+        "Prior week: 4 late-night sends, Mon 8am and Wed 7pm boundary violations",
+        "Current week: 0 late-night sends, 0 meetings \u2014 reflects disengagement not recovery"
+      ],
+      "days_affected": [
+        "Mon",
+        "Wed"
+      ],
+      "historical_frequency": 1,
+      "weeks_consecutive": 1
+    }
+  ],
+  "no_patterns_detected": false,
+  "analysis_confidence": "high"
+}

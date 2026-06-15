@@ -1,0 +1,25 @@
+{
+  "week_start": "2026-06-08",
+  "total_load_score": 72,
+  "capacity_exceeded_days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "primary_load_driver": "financial",
+  "financial_stress_present": true,
+  "load_by_day": {
+    "Mon": 65,
+    "Tue": 65,
+    "Wed": 70,
+    "Thu": 85,
+    "Fri": 90,
+    "Sat": 55,
+    "Sun": 55
+  },
+  "summary": "A week of near-total task paralysis driven by acute financial crisis \u2014 critical checking balance, two declined transfers, credit score damage, and a tax deadline landing on Friday, compounding a job rejection mid-week into a sustained state of overwhelm with zero tasks completed across all seven days."
+}

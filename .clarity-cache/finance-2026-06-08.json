@@ -1,0 +1,30 @@
+{
+  "week_start": "2026-06-08",
+  "source": "email_derived_signals",
+  "total_spend": 1122.49,
+  "spend_by_category": {
+    "housing": 420.49,
+    "shopping": 320.0,
+    "food_delivery": 85.0,
+    "financial": 0.0,
+    "subscriptions": 47.0,
+    "other": 250.0
+  },
+  "spend_vs_budget_pct": 105.0,
+  "high_spend_categories": [
+    "housing",
+    "shopping"
+  ],
+  "budget_reference_week": "2026-04-07",
+  "budget_baseline_spend": 547.0,
+  "financial_stress_signals": {
+    "checking_balance_critical": true,
+    "lowest_balance_observed": 59.01,
+    "transfer_declined": true,
+    "transfer_declined_count": 2,
+    "credit_score_impact": true,
+    "tax_deadline_imminent": true,
+    "tax_deadline_date": "2026-06-15",
+    "new_accounts_opened_this_week": 3
+  }
+}

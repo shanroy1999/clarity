@@ -1,0 +1,13 @@
+{
+  "report_markdown": "You didn't have a single meeting this week, received 201 emails, completed zero of 14 tasks across all seven days, and spent $1,122 on a budget that only had room for $1,068 \u2014 while your checking account hit $59.01 after rent cleared.\n\n**The money situation is acute.** Two transfers got declined. Your credit score took a hit. You had 18 financial alert emails sitting in a 45-unread pile that also included an advance tax deadline for today, June 15. Opening three new accounts (Xfinity, Ally, concierge registration) while running a $59 balance isn't building infrastructure \u2014 it's debt surface expanding at the worst possible moment.\n\n**You froze.** Fourteen tasks, zero completions, every single day. Last week you completed 18% \u2014 already low \u2014 and this week that dropped to nothing. This isn't laziness. This is what happens when someone's nervous system is managing a financial emergency and a job rejection and a move simultaneously. The brain deprioritizes everything that isn't survival. The tasks didn't get avoided because they weren't important. They got avoided because finishing them requires bandwidth you were spending just staying upright.\n\n**The rejection landed in the middle of the move, and you haven't touched it.** No follow-up sent, no personal emails out at all \u2014 201 received, zero sent. The apartment is real, the rent is paid, the new accounts are open, but you've gone quiet. That's not processing; that's a door staying closed because opening it means deciding what comes next, and right now \"what comes next\" is terrifying.\n\nEvery pattern here \u2014 the paralysis, the financial exposure, the silence \u2014 traces back to one thing: you're absorbing a major life transition without a financial floor to stand on.",
+  "root_cause": "You moved, got rejected, and hit near-zero in your checking account in the same week \u2014 and you're trying to hold all of it without telling anyone.",
+  "word_count": 318,
+  "patterns_addressed": [
+    "financial_stress_spiral",
+    "avoidance_loop",
+    "social_withdrawal",
+    "life_transition_overload"
+  ],
+  "quality_score": "passed",
+  "week_start": "2026-06-08"
+}
