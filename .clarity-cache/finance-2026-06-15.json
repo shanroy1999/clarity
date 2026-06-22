@@ -1,0 +1,7 @@
+{
+  "week_start": "2026-06-15",
+  "total_spend": 0.0,
+  "spend_vs_budget_pct": 0.0,
+  "high_spend_categories": [],
+  "note": "data/transactions.csv only contains records from 2026-04-07 to 2026-04-13; no transactions exist for this week"
+}

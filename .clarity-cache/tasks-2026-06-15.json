@@ -1,0 +1,11 @@
+{
+  "week_start": "2026-06-15",
+  "total_tasks": 0,
+  "completion_rate": 0.0,
+  "tasks_by_category": {},
+  "most_avoided_category": null,
+  "zero_completion_days": [],
+  "overdue_count": 0,
+  "rescheduled_count": 0,
+  "note": "no Todoist tasks had due dates within this week; source data is stale (last activity 2026-04-13)"
+}
