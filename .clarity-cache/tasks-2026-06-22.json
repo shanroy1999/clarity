@@ -1,0 +1,16 @@
+{
+  "week_start": "2026-06-22",
+  "total_tasks": 0,
+  "completed": 0,
+  "completion_rate": 0.0,
+  "by_category": {
+    "financial": {"total": 0, "completed": 0, "moved": 0},
+    "personal": {"total": 0, "completed": 0, "moved": 0},
+    "communication": {"total": 0, "completed": 0, "moved": 0},
+    "work": {"total": 0, "completed": 0, "moved": 0},
+    "admin": {"total": 0, "completed": 0, "moved": 0}
+  },
+  "zero_completion_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+  "most_avoided_category": "",
+  "high_move_count": 0
+}
