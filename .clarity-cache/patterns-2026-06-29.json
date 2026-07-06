@@ -1,0 +1,64 @@
+{
+  "week_start": "2026-06-29",
+  "patterns_detected": [
+    {
+      "type": "avoidance_loop",
+      "severity": "MEDIUM",
+      "evidence": [
+        "14 tasks, 0 completed \u2014 0% completion rate across all 7 days",
+        "3 overdue tasks carried forward, indicating avoidance predates this snapshot",
+        "Prior week (April 7): personal tasks 4 moved/0 completed; financial tasks 3 moved/0 completed"
+      ],
+      "days_affected": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "historical_frequency": 2,
+      "weeks_consecutive": 1
+    },
+    {
+      "type": "social_withdrawal",
+      "severity": "MEDIUM",
+      "evidence": [
+        "156 of 201 emails unread \u2014 78% unread rate",
+        "5 unanswered threads including financial/service items requiring action",
+        "Communication tasks: 2 total, 0 completed",
+        "18 financial notification emails being ignored alongside job search signals"
+      ],
+      "days_affected": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "historical_frequency": 2,
+      "weeks_consecutive": 1
+    },
+    {
+      "type": "depletion_cascade",
+      "severity": "LOW",
+      "evidence": [
+        "April 7 week: 14 meeting hours with 6 back-to-back blocks drove zero task completion Mon-Wed",
+        "Current week: 8-hour focus blocks available every day \u2014 and still 0 completions",
+        "Prior depletion appears to have left a lasting paralysis"
+      ],
+      "days_affected": [
+        "Mon",
+        "Tue",
+        "Wed"
+      ],
+      "historical_frequency": 1,
+      "weeks_consecutive": 1
+    }
+  ],
+  "no_patterns_detected": false,
+  "analysis_confidence": "medium"
+}

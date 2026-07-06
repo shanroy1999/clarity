@@ -1,0 +1,13 @@
+{
+  "report_markdown": "You had zero meetings this week and 8 uninterrupted hours of focus available every single day. You completed 0 of 14 tasks. That's not a scheduling problem.\n\n**Avoidance loop.** All seven days ended at zero completions \u2014 not one task touched across admin (11 tasks), communication (2), or personal (1). Three of those were already overdue when the week started, meaning this avoidance predates the snapshot by at least a week. This pattern has now appeared in 2 of your tracked weeks.\n\n**Social withdrawal.** 156 of 201 emails sit unread \u2014 a 78% unread rate \u2014 including 5 threads requiring a direct response and 18 financial notification emails. You're not behind because you're busy; the calendar was empty all week. The 2 communication tasks in your list? Also untouched.\n\n**Depletion cascade.** The April 7 week hit you with 14 meeting hours and 6 back-to-back blocks, and task completion collapsed Monday through Wednesday. That's understandable. What's not: this week offered 0 meetings and full open days, and the completion number held at exactly 0. The conditions for action are present. The action isn't happening.\n\nThe avoidance loop, the sealed inbox, and the lingering paralysis aren't three separate problems \u2014 they're one response to financial pressure that has nowhere safe to land.\n\nTwo new credit inquiries, active loan matching, a new bank account setup, 4 bank statements, and 2 job search signals all arrived in a single week while you left 18 financial notification emails unread. The 11 admin tasks you haven't touched are almost certainly the ones tied to this. You're not frozen because you're disorganized \u2014 you're frozen because the financial situation has become too threatening to look at directly, and everything on your task list is a reminder that you haven't.",
+  "root_cause": "The weight of unresolved financial pressure has made every inbox open and task start feel like a confrontation you're not ready for, converting avoidance into the path of least resistance across all seven days.",
+  "word_count": 291,
+  "patterns_addressed": [
+    "avoidance_loop",
+    "social_withdrawal",
+    "depletion_cascade"
+  ],
+  "quality_score": "passed",
+  "load_score": 44,
+  "patterns_detected": 3
+}

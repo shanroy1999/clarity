@@ -1,0 +1,23 @@
+{
+  "week_start": "2026-06-29",
+  "total_load_score": 44,
+  "capacity_exceeded_days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "primary_load_driver": "task",
+  "financial_stress_present": true,
+  "load_by_day": {
+    "Mon": 6,
+    "Tue": 6,
+    "Wed": 6,
+    "Thu": 6,
+    "Fri": 6
+  },
+  "summary": "Zero meeting pressure masked a week of complete task paralysis \u2014 not one of 14 tasks completed across all seven days \u2014 compounded by real financial stress: high credit utilization, two new credit inquiries, and active loan matching against a job-search backdrop."
+}

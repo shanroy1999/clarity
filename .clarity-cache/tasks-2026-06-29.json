@@ -1,0 +1,36 @@
+{
+  "week_start": "2026-06-29",
+  "total_tasks": 14,
+  "completed": 0,
+  "completion_rate": 0.0,
+  "tasks_by_category": {
+    "admin": {
+      "total": 11,
+      "completed": 0,
+      "moved": 0
+    },
+    "communication": {
+      "total": 2,
+      "completed": 0,
+      "moved": 0
+    },
+    "personal": {
+      "total": 1,
+      "completed": 0,
+      "moved": 0
+    }
+  },
+  "most_avoided_category": "admin",
+  "zero_completion_days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "overdue_tasks": 3,
+  "rescheduled_tasks": 0,
+  "notes": "All 14 tasks are Todoist onboarding samples from Apr 2026 \u2014 no user-created tasks, 0 completions in 85+ days"
+}

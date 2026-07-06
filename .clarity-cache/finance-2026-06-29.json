@@ -1,0 +1,18 @@
+{
+  "week_start": "2026-06-29",
+  "total_spend": 51.59,
+  "spend_vs_budget_pct": -84.8,
+  "high_spend_categories": [],
+  "by_category": {
+    "subscriptions": 51.59
+  },
+  "financial_stress_indicators": {
+    "credit_usage_high": true,
+    "new_credit_inquiries": 2,
+    "loan_offer_matches": true,
+    "new_bank_account_setup": true,
+    "bank_statements_received": 4,
+    "job_search_signals": 2
+  },
+  "notes": "transactions.csv absent for this week. Financial signals derived from email metadata only. Multiple credit inquiries and high utilization suggest active financial pressure."
+}

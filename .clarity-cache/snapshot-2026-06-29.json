@@ -1,0 +1,70 @@
+{
+  "week_start": "2026-06-29",
+  "total_meeting_hours": 0.0,
+  "meetings_per_day": {
+    "Mon": 0,
+    "Tue": 0,
+    "Wed": 0,
+    "Thu": 0,
+    "Fri": 0,
+    "Sat": 0,
+    "Sun": 0
+  },
+  "back_to_back_count": 0,
+  "free_evening_count": 7,
+  "longest_focus_block_hours": 8.0,
+  "overload_days": [],
+  "boundary_violations": [],
+  "total_emails_received": 201,
+  "unread_count": 156,
+  "late_night_sends": 0,
+  "unanswered_threads": 5,
+  "financial_notification_count": 18,
+  "job_match_emails": 3,
+  "credit_inquiry_alerts": 2,
+  "total_tasks": 14,
+  "completed": 0,
+  "completion_rate": 0.0,
+  "tasks_by_category": {
+    "admin": {
+      "total": 11,
+      "completed": 0,
+      "moved": 0
+    },
+    "communication": {
+      "total": 2,
+      "completed": 0,
+      "moved": 0
+    },
+    "personal": {
+      "total": 1,
+      "completed": 0,
+      "moved": 0
+    }
+  },
+  "most_avoided_category": "admin",
+  "zero_completion_days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "overdue_tasks": 3,
+  "total_spend": 51.59,
+  "spend_vs_budget_pct": -84.8,
+  "high_spend_categories": [],
+  "by_category": {
+    "subscriptions": 51.59
+  },
+  "financial_stress_indicators": {
+    "credit_usage_high": true,
+    "new_credit_inquiries": 2,
+    "loan_offer_matches": true,
+    "new_bank_account_setup": true,
+    "bank_statements_received": 4,
+    "job_search_signals": 2
+  }
+}
