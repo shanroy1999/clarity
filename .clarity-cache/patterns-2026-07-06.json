@@ -1,0 +1,51 @@
+{
+  "week_start": "2026-07-06",
+  "patterns_detected": [
+    {
+      "type": "avoidance_loop",
+      "severity": "MEDIUM",
+      "evidence": [
+        "0 tasks completed across all 7 days (zero_completion_days spans Mon\u2013Sun)",
+        "10 tasks active in system, none are personal \u2014 only the default Todoist onboarding tasks added Apr 13; no real tasks were ever created",
+        "6 unanswered threads despite calendar completely clear (0 meetings this week) \u2014 time was available",
+        "April 7 week also showed 18% task completion with personal tasks flagged as most avoided",
+        "The task system has been structurally abandoned: zero personal tasks added in 3 months"
+      ],
+      "days_affected": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "historical_frequency": 2,
+      "weeks_consecutive": 1
+    },
+    {
+      "type": "social_withdrawal",
+      "severity": "HIGH",
+      "evidence": [
+        "0 emails sent this week vs 201 received \u2014 complete communication blackout",
+        "6 unanswered threads older than 3 days, including 3 LinkedIn connection requests and an apartment follow-up from July 9",
+        "0 calendar events this week \u2014 no meetings accepted or extended",
+        "April 7 week had 11 unanswered threads and 4 late-night sends; this week the outbound channel went completely dark",
+        "Job search signals detected in inbox (Google Careers \u00d72, JPMorgan, Nexxt \u00d73, CodePath) yet no outreach sent"
+      ],
+      "days_affected": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "historical_frequency": 2,
+      "weeks_consecutive": 1
+    }
+  ],
+  "no_patterns_detected": false,
+  "analysis_confidence": "medium"
+}

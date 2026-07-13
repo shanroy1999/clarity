@@ -1,0 +1,24 @@
+{
+  "week_start": "2026-07-06",
+  "total_tasks": 10,
+  "completed": 0,
+  "completion_rate": 0.0,
+  "tasks_by_category": {
+    "work": {
+      "total": 10,
+      "completed": 0,
+      "moved": 0
+    }
+  },
+  "most_avoided_category": "work",
+  "zero_completion_days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "data_note": "All tasks are default Todoist onboarding tasks; no personal tasks created"
+}

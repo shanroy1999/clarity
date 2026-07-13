@@ -1,0 +1,21 @@
+{
+  "week_start": "2026-07-06",
+  "total_load_score": 40,
+  "capacity_exceeded_days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri"
+  ],
+  "primary_load_driver": "combined",
+  "financial_stress_present": true,
+  "load_by_day": {
+    "Mon": 8,
+    "Tue": 8,
+    "Wed": 8,
+    "Thu": 8,
+    "Fri": 8
+  },
+  "summary": "Zero meetings but zero output: the week's capacity was not consumed by schedule but by invisible load \u2014 financial stress signals accumulating in inbox, job search anxiety, and complete disengagement from task and communication systems."
+}

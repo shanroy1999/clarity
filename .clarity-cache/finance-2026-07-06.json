@@ -1,0 +1,19 @@
+{
+  "week_start": "2026-07-06",
+  "data_note": "Financial data sourced from Apr 2026 transactions.csv (Jul 2026 data not available)",
+  "total_spend": 430.57,
+  "spend_vs_budget_pct": 73.7,
+  "high_spend_categories": [
+    "groceries",
+    "food_delivery"
+  ],
+  "by_category": {
+    "food_delivery": 110.0,
+    "groceries": 128.7,
+    "dining_out": 49.5,
+    "transport": 8.4,
+    "subscriptions": 15.99,
+    "shopping": 67.99,
+    "fitness": 49.99
+  }
+}
