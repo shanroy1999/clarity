@@ -1,0 +1,14 @@
+{
+  "week_start": "2026-07-13",
+  "total_spend": 0.0,
+  "spend_vs_budget_pct": 0.0,
+  "high_spend_categories": [],
+  "financial_stress_signals": [
+    "credit_score_declined",
+    "credit_card_debt_1725_usd",
+    "multiple_credit_alert_emails",
+    "rent_split_flexibility_needed",
+    "tax_return_not_filed"
+  ],
+  "data_note": "No July transaction data in CSV (CSV covers April only). Financial stress inferred from email signals: credit score decline, $1,725 CC debt alert, multiple Experian/SoFi/CapOne alerts."
+}

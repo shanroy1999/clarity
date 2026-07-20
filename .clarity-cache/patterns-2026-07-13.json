@@ -1,0 +1,36 @@
+{
+  "week_start": "2026-07-13",
+  "patterns_detected": [
+    {
+      "type": "avoidance_loop",
+      "severity": "MEDIUM",
+      "evidence": [
+        "Admin category holds 12 of 14 tasks with 0% completion rate — explicitly flagged as most_avoided_category for the week",
+        "Zero task completions across all 7 days (Mon–Sun), a regression from the 18% rate and Mon–Wed collapse seen in April 2026",
+        "Data quality notes confirm these are the same onboarding tasks created in April 2026 — approximately 14 weeks of unbroken non-completion",
+        "April 2026 snapshot previously detected avoidance_loop at LOW: personal tasks moved 4 times, financial tasks moved 3 times, 0 completions in both categories",
+        "Financial avoidance from April has materialized into concrete consequences: credit score declined, credit card debt at $1,725, tax return still unfiled 3+ months later",
+        "Pattern confirmed across two separate snapshots — severity escalated from LOW to MEDIUM per cross-week calibration"
+      ],
+      "days_affected": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+      "historical_frequency": 2,
+      "weeks_consecutive": 1
+    },
+    {
+      "type": "social_withdrawal",
+      "severity": "LOW",
+      "evidence": [
+        "Only 1 communication task of 14 total, with 0% completion alongside every other category",
+        "3 unanswered email threads despite active inbox monitoring (1 unread of 201 received — inbox is watched, not avoided, but replies are withheld)",
+        "Job rejection signal present — a documented predictor of shame-driven social retreat",
+        "Immigration stress and financial deterioration (credit score decline, $1,725 credit card debt) co-occur with communication disengagement this week",
+        "No late-night sends and 7 free evenings indicate disengagement rather than overwhelm — time is available but not used for connection"
+      ],
+      "days_affected": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+      "historical_frequency": 1,
+      "weeks_consecutive": 1
+    }
+  ],
+  "no_patterns_detected": false,
+  "analysis_confidence": "medium"
+}

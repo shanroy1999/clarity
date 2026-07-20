@@ -1,0 +1,23 @@
+{
+  "week_start": "2026-07-13",
+  "total_load_score": 44,
+  "capacity_exceeded_days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "primary_load_driver": "combined",
+  "financial_stress_present": true,
+  "load_by_day": {
+    "Mon": 9,
+    "Tue": 9,
+    "Wed": 9,
+    "Thu": 9,
+    "Fri": 9
+  },
+  "summary": "Zero task completions across all seven days alongside five concurrent financial stress signals \u2014 credit decline, active debt, job rejection, immigration uncertainty, and overdue taxes \u2014 indicates a week of complete paralysis where the calendar is empty but the burden is not."
+}
