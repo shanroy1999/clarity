@@ -1,0 +1,49 @@
+{
+  "week_start": "2026-07-20",
+  "patterns_detected": [
+    {
+      "type": "avoidance_loop",
+      "severity": "HIGH",
+      "evidence": [
+        "0 of 14 tasks completed this week",
+        "Admin category: 10 tasks, 0 completed",
+        "Work category: 3 tasks, 0 completed",
+        "3 tasks overdue with no completion",
+        "Prior week (Apr): 18% completion for context"
+      ],
+      "days_affected": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "historical_frequency": 1,
+      "weeks_consecutive": 1
+    },
+    {
+      "type": "social_withdrawal",
+      "severity": "MEDIUM",
+      "evidence": [
+        "0 calendar events scheduled or attended this week",
+        "0 emails sent (no outgoing communication)",
+        "201 emails received, all unanswered except automated replies",
+        "3 unanswered human-adjacent threads (apartment, coach, program)",
+        "Prior week (Apr): 14 meeting hours for comparison"
+      ],
+      "days_affected": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "historical_frequency": 1,
+      "weeks_consecutive": 1
+    }
+  ],
+  "no_patterns_detected": false,
+  "analysis_confidence": "medium"
+}

@@ -1,0 +1,19 @@
+{
+  "week_start": "2026-07-20",
+  "data_note": "transactions.csv only has April 2026 data \u2014 used as 3-month baseline proxy, no current-week spend available",
+  "total_spend": null,
+  "spend_vs_budget_pct": null,
+  "high_spend_categories": [
+    "food_delivery",
+    "groceries"
+  ],
+  "by_category": {
+    "groceries": 128.7,
+    "food_delivery": 110.0,
+    "shopping": 67.99,
+    "fitness": 49.99,
+    "dining_out": 49.5,
+    "transport": 24.39
+  },
+  "three_month_weekly_avg": 430.57
+}

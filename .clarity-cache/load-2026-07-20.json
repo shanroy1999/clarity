@@ -1,0 +1,23 @@
+{
+  "week_start": "2026-07-20",
+  "total_load_score": 28,
+  "capacity_exceeded_days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "primary_load_driver": "task",
+  "financial_stress_present": false,
+  "load_by_day": {
+    "Mon": 0,
+    "Tue": 0,
+    "Wed": 0,
+    "Thu": 0,
+    "Fri": 0
+  },
+  "summary": "Low external demand but total task paralysis \u2014 14 tasks outstanding with 0% completion across all 7 days"
+}
