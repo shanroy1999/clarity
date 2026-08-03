@@ -1,0 +1,49 @@
+{
+  "week_start": "2026-07-27",
+  "patterns_detected": [
+    {
+      "type": "avoidance_loop",
+      "severity": "HIGH",
+      "evidence": [
+        "0 tasks completed across all 5 work days (completion_rate 0.0%)",
+        "7 work-category tasks active with 0 completions",
+        "5 admin tasks with 2 rescheduled (moved=2) and 0 completions",
+        "April snapshot had same pattern in personal tasks (0/3 completed, 4 moved)",
+        "Task backlog grew from 11 (April) to 14 (July) with completion rate dropping from 18% to 0%"
+      ],
+      "days_affected": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+      "historical_frequency": 2,
+      "weeks_consecutive": 1
+    },
+    {
+      "type": "social_withdrawal",
+      "severity": "MEDIUM",
+      "evidence": [
+        "201 emails received, 0 emails sent across the full week",
+        "5 actionable threads unanswered including job leads and housing notices",
+        "0 personal tasks in the task list (none added or tracked)",
+        "No calendar meetings or social commitments recorded",
+        "Communication tasks (2 active) have 0 completions"
+      ],
+      "days_affected": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+      "historical_frequency": 1,
+      "weeks_consecutive": 1
+    },
+    {
+      "type": "boundary_erosion",
+      "severity": "LOW",
+      "evidence": [
+        "18 financial alert emails received (bank notifications, credit monitoring, investment alerts)",
+        "5 job search signals in inbox (recruiters, program admissions, application updates)",
+        "WashingtonESD employment services email suggests active job transition",
+        "Apartment/housing communications suggest external life admin pressure",
+        "Spend 26.4% above 3-month average despite no work commitments this week"
+      ],
+      "days_affected": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+      "historical_frequency": 1,
+      "weeks_consecutive": 1
+    }
+  ],
+  "no_patterns_detected": false,
+  "analysis_confidence": "high"
+}

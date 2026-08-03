@@ -1,0 +1,41 @@
+{
+  "total_tasks": 14,
+  "completed": 0,
+  "completion_rate": 0.0,
+  "tasks_by_category": {
+    "financial": {
+      "total": 0,
+      "completed": 0,
+      "moved": 0
+    },
+    "personal": {
+      "total": 0,
+      "completed": 0,
+      "moved": 0
+    },
+    "communication": {
+      "total": 2,
+      "completed": 0,
+      "moved": 0
+    },
+    "work": {
+      "total": 7,
+      "completed": 0,
+      "moved": 0
+    },
+    "admin": {
+      "total": 5,
+      "completed": 0,
+      "moved": 2
+    }
+  },
+  "most_avoided_category": "work",
+  "zero_completion_days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri"
+  ],
+  "overdue_count": 3
+}

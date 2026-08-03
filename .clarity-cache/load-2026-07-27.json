@@ -1,0 +1,15 @@
+{
+  "week_start": "2026-07-27",
+  "total_load_score": 42,
+  "capacity_exceeded_days": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+  "primary_load_driver": "task",
+  "financial_stress_present": false,
+  "load_by_day": {
+    "Mon": 28,
+    "Tue": 28,
+    "Wed": 28,
+    "Thu": 28,
+    "Fri": 28
+  },
+  "summary": "A structureless week: zero meetings, zero task completions, 14 tasks accumulating — output collapsed in the absence of external accountability."
+}
