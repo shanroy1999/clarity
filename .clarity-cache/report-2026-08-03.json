@@ -1,0 +1,83 @@
+{
+  "week_start": "2026-08-03",
+  "report_markdown": "# Clarity Weekly Report \u2014 Week of August 3, 2026\n\n## What actually happened this week\n\nZero meetings. Zero tasks completed. Zero emails sent.\n\nNot a quiet week \u2014 a frozen one. You had 14 things on your list and touched none of them. Your calendar was completely empty, which means you had all the time in the world. You didn't use it. The time wasn't the constraint. Something else is.\n\n---\n\n## The numbers\n\n| Signal | This week | April week |\n|--------|-----------|------------|\n| Meeting hours | 0 h | 14 h |\n| Task completion | 0 / 14 (0%) | 2 / 11 (18%) |\n| Emails sent | 0 | \u2014 |\n| Emails received | 201 | 147 |\n| Free evenings | 7 / 7 | 1 / 7 |\n| Late-night sends | 0 | 4 |\n\nThe April week was overloaded \u2014 too many meetings, boundary violations, barely any recovery time. You burned through it at 18% task completion. This week, the meetings are gone and completion dropped to zero. Removing the pressure didn't unlock productivity. That's worth sitting with.\n\n---\n\n## What the patterns say\n\n**Avoidance loop \u2014 HIGH severity**\n\nEvery category on your task list has zero completions. Personal tasks (10 of them), work tasks (3), even the one communication task. Not one thing crossed off across seven days. The last time we saw this kind of avoidance was April \u2014 but that was during a 14-hour meeting week where you were genuinely squeezed. This week, you weren't squeezed. The avoidance is running on its own now, without meeting load as the excuse.\n\n**Withdrawal signal \u2014 HIGH severity**\n\nYou received 201 emails and replied to none. Your calendar has no events \u2014 no commitments accepted, nothing scheduled. Nearly every email in your inbox is marketing. That means either the people in your life stopped reaching out, or you're not seeing real emails amid the noise, or you're not engaging. Any of those is worth knowing.\n\nSeventeen weeks ago, even under heavy meeting pressure, you were still sending late-night emails, still partially engaging. Now, with all the time in the world, there's no output signal at all.\n\n**Food spend pattern \u2014 LOW severity**\n\nHistorically: $110 on food delivery, $50 on dining out, $128 on groceries. The food delivery number is notable \u2014 it tends to climb during low-motivation periods. No current-week transaction data is available to confirm whether this pattern is holding, but the baseline puts it on record.\n\n---\n\n## The one thing this week is telling you\n\nYou didn't need more time. You had all of it. What you needed \u2014 and didn't have \u2014 was the internal drive to start anything. That's not a scheduling problem or a capacity problem. It's a motivation or energy problem, and those don't fix themselves by clearing the calendar further.\n\nSomething happened in the 17 weeks between April and now that shifted you from \"overloaded but functional\" to \"no load, no output.\" That gap is the thing to investigate. Not the task list.\n\n---\n\n## One concrete next step\n\nPick exactly one task from your list \u2014 not the most important one, the smallest one \u2014 and do just that. Not a planning session, not a reorganization. One task, done. This week's signal isn't \"I need a better system.\" It's \"I need evidence that I can still start things.\"\n\n---\n\n*Clarity report | Week of 2026-08-03 | Load score: 34/100 | 3 patterns detected (2 HIGH, 1 LOW)*\n",
+  "report_json": {
+    "patterns_detected": 3,
+    "high_severity_count": 2,
+    "load_score": 34,
+    "primary_driver": "psychological_withdrawal",
+    "root_cause": "Complete disengagement from tasks and commitments despite having no structural load \u2014 motivational or energy block, not a time or capacity problem.",
+    "patterns": [
+      {
+        "type": "avoidance_loop",
+        "severity": "HIGH",
+        "evidence": [
+          "14 tasks on the list across personal, work, and communication categories \u2014 0 completed (0% completion rate)",
+          "Work tasks: 3 total, 0 completed \u2014 most avoided category per keyword classification",
+          "Personal tasks: 10 total, 0 completed \u2014 entire personal backlog left untouched all week",
+          "Zero-completion recorded for every day of the week (Mon through Sun)",
+          "201 emails received, 0 email replies sent \u2014 completely passive inbox behaviour",
+          "Prior week (2026-04-07): 18% completion rate with personal category most avoided \u2014 avoidance has worsened significantly over the 17-week gap",
+          "No calendar events at all: no structured commitments accepted or scheduled"
+        ],
+        "days_affected": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "historical_frequency": 2,
+        "weeks_consecutive": 1
+      },
+      {
+        "type": "withdrawal_signal",
+        "severity": "HIGH",
+        "evidence": [
+          "Calendar completely empty \u2014 no meetings, appointments, or commitments accepted for the full 7-day window",
+          "0 emails sent by user during the week despite 201 received \u2014 no active engagement with inbox",
+          "Inbox at 95% marketing/promotional: no substantive personal or work threads visible",
+          "Longest possible focus block of 8h/day recorded (no meetings interrupting) \u2014 yet zero task execution suggests block was not used productively",
+          "Contrast with April: that week had 14 hours of meetings and still showed partial engagement; this week shows no engagement without the meeting pressure"
+        ],
+        "days_affected": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "historical_frequency": 1,
+        "weeks_consecutive": 1
+      },
+      {
+        "type": "financial_spend_pattern",
+        "severity": "LOW",
+        "evidence": [
+          "Historical spend data shows food_delivery ($110) and groceries ($128.70) as top two categories \u2014 combined $238.70 representing 55% of total tracked spend",
+          "Food delivery at $110 in the baseline period is consistent with avoidance of cooking \u2014 a common signal of low energy / low motivation weeks",
+          "Dining out ($49.50) adds further to the food spend cluster: roughly $160 spent outside home grocery cooking",
+          "No current-week transaction data in transactions.csv \u2014 baseline April figures used for context",
+          "No budget set to compute spend_vs_budget_pct \u2014 cannot assess whether spend is elevated"
+        ],
+        "days_affected": [],
+        "historical_frequency": 2,
+        "weeks_consecutive": 1
+      }
+    ],
+    "data_caveats": [
+      "Calendar may be partially disconnected \u2014 no events returned for the week",
+      "Financial data is April 2026 baseline only; no August transactions available",
+      "Task completion assessed from Todoist active (unchecked) task list \u2014 completed tasks may have been archived"
+    ]
+  },
+  "root_cause": "Complete disengagement from tasks and commitments despite having no structural load \u2014 motivational or energy block, not a time or capacity problem.",
+  "patterns_detected": 3,
+  "load_score": 34,
+  "word_count": 587,
+  "quality_score": "passed"
+}

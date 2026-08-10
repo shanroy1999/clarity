@@ -1,0 +1,23 @@
+{
+  "week_start": "2026-08-03",
+  "total_load_score": 34,
+  "capacity_exceeded_days": [],
+  "primary_load_driver": "psychological_withdrawal",
+  "financial_stress_present": false,
+  "load_by_day": {
+    "Mon": 30,
+    "Tue": 30,
+    "Wed": 30,
+    "Thu": 35,
+    "Fri": 40,
+    "Sat": 35,
+    "Sun": 35
+  },
+  "load_breakdown": {
+    "meeting_load": 0,
+    "task_backlog_load": 45,
+    "email_volume_load": 25,
+    "financial_load": 20
+  },
+  "summary": "Structured meeting load is zero \u2014 the week had no scheduled commitments at all. The real burden this week is invisible: a 14-task backlog with 0% completion rate signals blocked motivation rather than blocked time. Capacity was technically available all week; it simply wasn't used. The load is psychological, not calendrical."
+}

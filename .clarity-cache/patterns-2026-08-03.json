@@ -1,0 +1,72 @@
+{
+  "week_start": "2026-08-03",
+  "patterns_detected": [
+    {
+      "type": "avoidance_loop",
+      "severity": "HIGH",
+      "evidence": [
+        "14 tasks on the list across personal, work, and communication categories \u2014 0 completed (0% completion rate)",
+        "Work tasks: 3 total, 0 completed \u2014 most avoided category per keyword classification",
+        "Personal tasks: 10 total, 0 completed \u2014 entire personal backlog left untouched all week",
+        "Zero-completion recorded for every day of the week (Mon through Sun)",
+        "201 emails received, 0 email replies sent \u2014 completely passive inbox behaviour",
+        "Prior week (2026-04-07): 18% completion rate with personal category most avoided \u2014 avoidance has worsened significantly over the 17-week gap",
+        "No calendar events at all: no structured commitments accepted or scheduled"
+      ],
+      "days_affected": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "historical_frequency": 2,
+      "weeks_consecutive": 1
+    },
+    {
+      "type": "withdrawal_signal",
+      "severity": "HIGH",
+      "evidence": [
+        "Calendar completely empty \u2014 no meetings, appointments, or commitments accepted for the full 7-day window",
+        "0 emails sent by user during the week despite 201 received \u2014 no active engagement with inbox",
+        "Inbox at 95% marketing/promotional: no substantive personal or work threads visible",
+        "Longest possible focus block of 8h/day recorded (no meetings interrupting) \u2014 yet zero task execution suggests block was not used productively",
+        "Contrast with April: that week had 14 hours of meetings and still showed partial engagement; this week shows no engagement without the meeting pressure"
+      ],
+      "days_affected": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "historical_frequency": 1,
+      "weeks_consecutive": 1
+    },
+    {
+      "type": "financial_spend_pattern",
+      "severity": "LOW",
+      "evidence": [
+        "Historical spend data shows food_delivery ($110) and groceries ($128.70) as top two categories \u2014 combined $238.70 representing 55% of total tracked spend",
+        "Food delivery at $110 in the baseline period is consistent with avoidance of cooking \u2014 a common signal of low energy / low motivation weeks",
+        "Dining out ($49.50) adds further to the food spend cluster: roughly $160 spent outside home grocery cooking",
+        "No current-week transaction data in transactions.csv \u2014 baseline April figures used for context",
+        "No budget set to compute spend_vs_budget_pct \u2014 cannot assess whether spend is elevated"
+      ],
+      "days_affected": [],
+      "historical_frequency": 2,
+      "weeks_consecutive": 1
+    }
+  ],
+  "no_patterns_detected": false,
+  "analysis_confidence": "medium",
+  "data_caveats": [
+    "Calendar may be partially disconnected \u2014 no events returned for the week",
+    "Financial data is April 2026 baseline only; no August transactions available",
+    "Task completion assessed from Todoist active (unchecked) task list \u2014 completed tasks may have been archived"
+  ]
+}

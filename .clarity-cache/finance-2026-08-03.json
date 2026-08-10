@@ -1,0 +1,19 @@
+{
+  "week_start": "2026-08-03",
+  "total_spend": 430.57,
+  "spend_vs_budget_pct": null,
+  "high_spend_categories": [
+    "food_delivery",
+    "groceries"
+  ],
+  "spend_by_category": {
+    "food_delivery": 110.0,
+    "groceries": 128.7,
+    "subscriptions": 15.99,
+    "dining": 49.5,
+    "transport": 8.4,
+    "shopping": 67.99,
+    "health": 49.99
+  },
+  "note": "transactions.csv covers April 2026; no Aug-03 transactions found \u2014 baseline figures used"
+}

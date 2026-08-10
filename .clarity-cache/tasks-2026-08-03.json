@@ -1,0 +1,38 @@
+{
+  "week_start": "2026-08-03",
+  "total_tasks": 14,
+  "completed_tasks": 0,
+  "completion_rate": 0.0,
+  "overdue_tasks": 0,
+  "rescheduled_tasks": 0,
+  "tasks_by_category": {
+    "personal": {
+      "total": 10,
+      "completed": 0,
+      "overdue": 0,
+      "rescheduled": 0
+    },
+    "work": {
+      "total": 3,
+      "completed": 0,
+      "overdue": 0,
+      "rescheduled": 0
+    },
+    "communication": {
+      "total": 1,
+      "completed": 0,
+      "overdue": 0,
+      "rescheduled": 0
+    }
+  },
+  "most_avoided_category": "work",
+  "zero_completion_days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ]
+}
