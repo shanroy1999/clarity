@@ -1,0 +1,69 @@
+{
+  "week_start": "2026-08-10",
+  "patterns_detected": [
+    {
+      "type": "structural_disengagement",
+      "severity": "HIGH",
+      "evidence": [
+        "Zero meetings this week vs 14 meeting hours in the last recorded week (April 7, 2026) — a 100% drop",
+        "Google Calendar returned no events for the entire 7-day window (Aug 10–16)",
+        "No boundary violations, no overload days — because there is no structure at all to violate",
+        "No late-night email sends (0 vs 4 in April) — outbound communication has ceased entirely",
+        "WashingtonESD email in inbox signals Washington State Employment Security Department contact — possible unemployment-related",
+        "Job alert emails active: LinkedIn invitations (2), Google Careers notifications (2), Nexxt job alerts (2), CodePath admissions emails (2)"
+      ],
+      "days_affected": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+      "historical_frequency": 1,
+      "weeks_consecutive": 1
+    },
+    {
+      "type": "system_abandonment",
+      "severity": "HIGH",
+      "evidence": [
+        "Todoist task system contains only 14 default onboarding tutorial tasks created during initial setup in April 2026",
+        "Zero user-created tasks exist in the system — it was configured and never populated",
+        "0% task completion rate (0 of 14) — the tasks present aren't even being worked through",
+        "2 tutorial tasks overdue since April 2026 sit untouched for 18+ weeks",
+        "Zero-completion every single day of the week (Mon–Fri)",
+        "In April, tasks at least existed across real categories (financial, personal, work) — now those categories are empty"
+      ],
+      "days_affected": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+      "historical_frequency": 1,
+      "weeks_consecutive": 1
+    },
+    {
+      "type": "inbox_noise_dominance",
+      "severity": "MEDIUM",
+      "evidence": [
+        "201 emails received this week vs 147 in April — volume up 37% while signal-to-noise collapsed",
+        "~99% of senders are automated commercial/notification sources",
+        "Zero personal or work human-to-human emails detected across the full week",
+        "In April, 11 unanswered personal threads indicated human demands; this week there are none — not because inbox is cleaner, but because human communication has stopped",
+        "94 unread emails sat in inbox in April; this week all 201 were marked read — the inbox is being processed but contains nothing worth acting on",
+        "Inbox categories: retail promo, financial alerts, food delivery, subscription services, job alerts, logistics — pure consumption and monitoring signals"
+      ],
+      "days_affected": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+      "historical_frequency": 1,
+      "weeks_consecutive": 1
+    },
+    {
+      "type": "financial_vigilance_spike",
+      "severity": "MEDIUM",
+      "evidence": [
+        "19 financial service emails in one week: SoFi (7), CreditKarma (4), Experian (3), CapitalOne (3), AmericanExpress (2)",
+        "SoFi specializes in personal loans, student loan refinancing, and banking — 7 emails in a week suggests active loan product engagement or heavy marketing targeting",
+        "CreditKarma and Experian active monitoring (combined 7 emails) indicates heightened credit score awareness",
+        "Redfin house listing emails active — real estate browsing behavior",
+        "Washington ESD contact in inbox — possible unemployment insurance context",
+        "No transactions.csv data available for the current week to confirm actual spend changes"
+      ],
+      "days_affected": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+      "historical_frequency": 1,
+      "weeks_consecutive": 1
+    }
+  ],
+  "no_patterns_detected": false,
+  "analysis_confidence": "medium",
+  "prior_week_reference": "2026-04-07",
+  "weeks_gap_note": "18-week gap between recorded snapshots — patterns reflect change from April 2026 baseline, not consecutive week comparison"
+}

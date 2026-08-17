@@ -1,0 +1,17 @@
+{
+  "week_start": "2026-08-10",
+  "total_spend": null,
+  "spend_vs_budget_pct": null,
+  "high_spend_categories": [],
+  "by_category": {},
+  "data_note": "No transactions data available for week 2026-08-10. transactions.csv only contains April 2026 data. Reference week (2026-04-07): 340.57 GBP total, 65.9% food delivery.",
+  "financial_email_signals": {
+    "sofi_emails": 7,
+    "creditkarma_emails": 4,
+    "experian_emails": 3,
+    "capitalone_emails": 3,
+    "americanexpress_emails": 2,
+    "total_financial_service_emails": 19,
+    "signal": "Elevated financial monitoring activity suggests credit/loan activity or financial stress vigilance"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "week_start": "2026-08-10",
+  "total_tasks": 14,
+  "completed": 0,
+  "completion_rate": 0.0,
+  "tasks_by_category": {
+    "admin": {"total": 10, "completed": 0, "overdue": 0},
+    "work": {"total": 3, "completed": 0, "overdue": 0},
+    "communication": {"total": 1, "completed": 0, "overdue": 0},
+    "financial": {"total": 0, "completed": 0, "overdue": 0},
+    "personal": {"total": 0, "completed": 0, "overdue": 0}
+  },
+  "most_avoided_category": "admin",
+  "zero_completion_days": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+  "overdue_tasks": 2,
+  "data_note": "All 14 tasks are default Todoist onboarding samples created April 2026. No user-created tasks exist. Task management system never activated for real use."
+}
