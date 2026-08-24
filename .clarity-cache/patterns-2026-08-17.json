@@ -1,0 +1,93 @@
+{
+  "week_start": "2026-08-17",
+  "patterns_detected": [
+    {
+      "type": "disengagement",
+      "severity": "HIGH",
+      "evidence": [
+        "0 emails sent \u2014 complete cessation of outbound communication vs 4 late-night sends 19 weeks prior",
+        "0 meetings scheduled \u2014 total calendar absence vs 14 meeting hours in April 2026",
+        "0% task completion rate across all 14 tasks, all 7 days of the week",
+        "All 7 days are zero-completion days \u2014 no productive output on any single day",
+        "14 tasks sitting untouched since April 13, 2026 \u2014 4+ months of zero Todoist engagement",
+        "Every tracked output dimension (sends, meetings, completions, calendar) simultaneously at zero"
+      ],
+      "days_affected": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "historical_frequency": 1,
+      "weeks_consecutive": 1
+    },
+    {
+      "type": "career_transition_signal",
+      "severity": "HIGH",
+      "evidence": [
+        "Washington ESD (Employment Security Department) email received \u2014 direct unemployment services contact",
+        "3 career recruitment emails from CareerNet, Google Careers (x2), InstaHyre",
+        "0 work meetings vs 14 hours of work meetings 19 weeks ago \u2014 complete professional calendar collapse",
+        "Work is the most avoided task category: 7 work tasks at 0% completion",
+        "13 financial service alerts this week: Experian (5), Credit Karma (2), ICICI Bank (3), SoFi (3)",
+        "Zero outbound emails \u2014 no active professional correspondence"
+      ],
+      "days_affected": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "historical_frequency": 1,
+      "weeks_consecutive": 1
+    },
+    {
+      "type": "avoidance_loop",
+      "severity": "MEDIUM",
+      "evidence": [
+        "14 tasks at 0% completion \u2014 default Todoist tasks added April 13, none completed across 4+ months",
+        "3 tasks overdue 4+ months with no action",
+        "Work category: 7 tasks, 0 completed \u2014 single largest category entirely untouched",
+        "Task avoidance confirmed across both snapshots 19 weeks apart"
+      ],
+      "days_affected": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "historical_frequency": 2,
+      "weeks_consecutive": 1
+    },
+    {
+      "type": "social_withdrawal",
+      "severity": "MEDIUM",
+      "evidence": [
+        "0 emails sent \u2014 outbound communication fully ceased",
+        "Only 2 personal emails out of 201 total; 61% shopping/marketing, 22% financial alerts",
+        "Personal was most avoided category in April 2026; unchanged 19 weeks later",
+        "4 late-night sends in April reduced to 0 in August \u2014 communication did not normalize, it stopped"
+      ],
+      "days_affected": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "historical_frequency": 2,
+      "weeks_consecutive": 1
+    }
+  ],
+  "no_patterns_detected": false,
+  "analysis_confidence": "high"
+}

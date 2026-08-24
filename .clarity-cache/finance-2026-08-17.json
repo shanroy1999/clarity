@@ -1,0 +1,30 @@
+{
+  "week_start": "2026-08-17",
+  "data_available": false,
+  "note": "No transaction data found for week of 2026-08-17. transactions.csv contains only April 2026 data.",
+  "three_month_baseline": {
+    "total_april_spend": 430.57,
+    "by_category": {
+      "food_delivery": 202.6,
+      "groceries": 85.6,
+      "subscriptions": 65.98,
+      "transport": 8.4,
+      "shopping": 67.99
+    },
+    "high_spend_categories": [
+      "food_delivery"
+    ]
+  },
+  "total_spend": null,
+  "spend_vs_budget_pct": null,
+  "high_spend_categories": [
+    "food_delivery"
+  ],
+  "financial_stress_signals": {
+    "experian_alerts_this_week": 5,
+    "credit_karma_alerts": 2,
+    "icici_bank_notifications": 3,
+    "sofi_emails": 3,
+    "total_financial_service_emails": 13
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "week_start": "2026-08-17",
+  "total_tasks": 14,
+  "completion_rate": 0.0,
+  "tasks_by_category": {
+    "admin": 6,
+    "work": 7,
+    "communication": 1
+  },
+  "most_avoided_category": "work",
+  "zero_completion_days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "overdue_count": 3,
+  "overdue_tasks": [
+    {
+      "due": "2026-04-12",
+      "category": "admin"
+    },
+    {
+      "due": "2026-04-13",
+      "category": "work"
+    },
+    {
+      "due": "2026-04-12",
+      "category": "admin"
+    }
+  ],
+  "due_this_week": 0,
+  "notes": "All 14 tasks are default Todoist onboarding tasks added Apr 13. None completed. Multiple overdue by 4+ months."
+}

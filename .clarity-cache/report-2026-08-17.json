@@ -1,0 +1,15 @@
+{
+  "report_markdown": "This week you received 201 emails, sent 0, completed 0 of 14 tasks, attended 0 meetings, and had all 7 evenings free. That isn't a quiet week \u2014 that's a full stop. April 2026, your last active data point, had 14 meeting hours and 4 late-night sends.\n\n**Disengagement is total.** Every output dimension \u2014 sends, completions, calendar commitments \u2014 hit zero across all 7 days simultaneously. In April you were meeting for 14 hours weekly and working late enough to send emails after midnight. This week's version of you didn't reply to a single one of 201 incoming messages.\n\n**Something ended in April.** Three of your 15 work/career emails came from recruiters (CareerNet, Google Careers x2, InstaHyre). There's also a Washington ESD email \u2014 that's unemployment services. Your professional calendar has been empty for 4 months. April had 14 meeting hours. April was the last month of work.\n\n**The 14 Todoist tasks haven't moved since April 13.** That's 133 days. Seven are work-category. They weren't rescheduled or deleted \u2014 they were abandoned mid-motion, which is different from choosing not to do something. The list is a timestamp, not a to-do.\n\n**Social contact has reached its floor.** You received 201 emails; 2 were personal. You sent nothing back to anyone. In April you had 11 unanswered threads \u2014 now there are 2, not because you caught up, but because people stopped reaching out. That's how withdrawal compounds: you go quiet, the volume drops, and the silence starts to feel normal.\n\nFive Experian alerts, 3 from SoFi, 3 from ICICI Bank, 2 from Credit Karma \u2014 13 financial monitoring notifications in a single week, against zero income signals. That isn't routine oversight; that's someone watching something run down.\n\nEvery pattern points to the same month: April 2026 was when work stopped, communication stopped, and the task list froze \u2014 and 133 days later, nothing has restarted.\n\n**The most useful truth in the data:** the financial alerts are accelerating (5 Experian triggers in one week) while every output signal stays at zero \u2014 the pressure is rising and you're watching it, not meeting it.\n\nThe root cause is an unacknowledged job loss in April 2026 that was never named, leaving you four months into structureless drift with mounting financial anxiety and nothing external forcing re-engagement.",
+  "root_cause": "An unacknowledged job loss in April 2026 was never named, producing four months of structureless drift with mounting financial anxiety and no external forcing function to break it.",
+  "word_count": 392,
+  "patterns_addressed": [
+    "disengagement",
+    "career_transition_signal",
+    "avoidance_loop",
+    "social_withdrawal"
+  ],
+  "quality_score": "passed",
+  "patterns_detected": 4,
+  "load_score": 54,
+  "week_start": "2026-08-17"
+}

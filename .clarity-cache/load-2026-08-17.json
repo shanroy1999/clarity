@@ -1,0 +1,23 @@
+{
+  "week_start": "2026-08-17",
+  "total_load_score": 54,
+  "capacity_exceeded_days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "primary_load_driver": "drift",
+  "financial_stress_present": true,
+  "load_by_day": {
+    "Mon": 54,
+    "Tue": 54,
+    "Wed": 54,
+    "Thu": 54,
+    "Fri": 54
+  },
+  "summary": "A structureless week carrying uniform invisible load: zero task output across all seven days, 13 financial monitoring alerts signaling active credit concern, and job-search email traffic indicate a week of sustained psychological pressure with no productive throughput and no active human communication."
+}
