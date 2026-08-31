@@ -1,0 +1,33 @@
+{
+  "week_start": "2026-08-24",
+  "total_tasks": 14,
+  "completion_rate": 0.0,
+  "tasks_by_category": {
+    "work": {
+      "total": 8,
+      "completed": 0,
+      "overdue": 0,
+      "postponed": 0
+    },
+    "admin": {
+      "total": 5,
+      "completed": 0,
+      "overdue": 0,
+      "postponed": 0
+    },
+    "communication": {
+      "total": 1,
+      "completed": 0,
+      "overdue": 0,
+      "postponed": 0
+    }
+  },
+  "most_avoided_category": "work",
+  "zero_completion_days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "week_start": "2026-08-24",
+  "report_markdown": "## Week of 24 August 2026\n\nThis week you had no work meetings, 14 tasks, and completed zero of them. That is not a busy week gone wrong \u2014 that is a full week of available capacity producing nothing. You received 201 emails and sent none back. You spent \u00a3430.57, which is 48.5% above your 3-month average, with \u00a3110 going to food delivery alone.\n\n**The avoidance loop is tightening.** In April you had 14 hours of meetings and completed 18% of your tasks \u2014 overloaded, but still moving. This week: no meetings, and 0% completion. The 8 work tasks and 5 admin tasks sat exactly where you put them on Monday. The meeting load was not what was stopping you; removing it changed nothing.\n\n**You have gone quiet.** April's version of you was sending emails at midnight, frantic and reactive. This week's version sent zero. Not fewer \u2014 zero. 201 messages landed in your inbox and you made no moves outward at all. That is not rest. That is something closer to going dark.\n\n**The spending pattern is doing the work your calendar is not.** \u00a3110 on food delivery is the same number as April \u2014 it does not change whether you are overwhelmed or not. Add \u00a3128.70 in groceries, \u00a350 dining out, \u00a366 in subscriptions. Food and comfort spending is running at \u00a3238 while task output is running at zero. Your wallet is compensating for something your schedule is not resolving.\n\nThe root cause is not workload. You had all the time this week and still produced nothing \u2014 which means the friction is internal, not logistical.",
+  "root_cause": "You had all the capacity in the world this week and produced nothing \u2014 the blocker is not time or meetings, it is something internal that scheduling changes cannot fix.",
+  "word_count": 268,
+  "patterns_addressed": [
+    "avoidance_loop",
+    "social_withdrawal",
+    "depletion_cascade"
+  ],
+  "quality_score": "passed",
+  "pattern_count": 3,
+  "load_score": 38
+}

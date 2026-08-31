@@ -1,0 +1,15 @@
+{
+  "week_start": "2026-08-24",
+  "total_load_score": 38,
+  "capacity_exceeded_days": [],
+  "primary_load_driver": "task",
+  "financial_stress_present": true,
+  "load_by_day": {
+    "Mon": 8,
+    "Tue": 7,
+    "Wed": 8,
+    "Thu": 8,
+    "Fri": 7
+  },
+  "summary": "No meeting overload this week \u2014 the entire 14-task backlog sat untouched while food and subscription spend ran 48% above budget; load is moderate in score but the gap between capacity available and output delivered is complete."
+}

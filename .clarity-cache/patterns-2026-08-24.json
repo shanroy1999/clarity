@@ -1,0 +1,64 @@
+{
+  "week_start": "2026-08-24",
+  "patterns_detected": [
+    {
+      "type": "avoidance_loop",
+      "severity": "MEDIUM",
+      "evidence": [
+        "14 tasks open across work (8) and admin (5) categories \u2014 0 completed across the entire week",
+        "Completion rate dropped from 18% (April) to 0% (August) as task volume nearly doubled",
+        "All 5 weekdays show zero task completions \u2014 no single productive day",
+        "Work is the most avoided category with 8 tasks and 0 completions"
+      ],
+      "days_affected": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "historical_frequency": 2,
+      "weeks_consecutive": 1
+    },
+    {
+      "type": "social_withdrawal",
+      "severity": "MEDIUM",
+      "evidence": [
+        "201 emails received this week, 0 sent \u2014 complete absence of outbound communication",
+        "In April: 4 late-night sends and 11 unanswered threads (engaged, if frantic); now: silence",
+        "No sent emails found across the entire week \u2014 not even reactive replies",
+        "Calendar shows 0 work meetings and 0 personal calls scheduled"
+      ],
+      "days_affected": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "historical_frequency": 1,
+      "weeks_consecutive": 1
+    },
+    {
+      "type": "depletion_cascade",
+      "severity": "MEDIUM",
+      "evidence": [
+        "Food delivery spend: \u00a3110 this week (identical to April \u2014 a fixed coping behaviour)",
+        "Total spend \u00a3430.57, 48.5% above 3-month average \u2014 spending up while output is zero",
+        "Groceries at \u00a3128.70 + food delivery at \u00a3110 = \u00a3238.70 food spend vs total output of 0 tasks",
+        "April pattern: heavy meeting load led to low completion; August: no meetings, still zero completion \u2014 meeting load was not the cause"
+      ],
+      "days_affected": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "historical_frequency": 2,
+      "weeks_consecutive": 1
+    }
+  ],
+  "no_patterns_detected": false,
+  "analysis_confidence": "medium"
+}

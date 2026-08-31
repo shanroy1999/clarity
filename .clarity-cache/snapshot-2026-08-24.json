@@ -1,0 +1,61 @@
+{
+  "week_start": "2026-08-24",
+  "total_meeting_hours": 0.0,
+  "meetings_per_day": {
+    "Mon": 0,
+    "Tue": 0,
+    "Wed": 0,
+    "Thu": 0,
+    "Fri": 0
+  },
+  "back_to_back_count": 0,
+  "free_evening_count": 7,
+  "longest_focus_block_hours": 8.0,
+  "overload_days": [],
+  "total_emails_received": 201,
+  "unread_count": 0,
+  "late_night_sends": 0,
+  "unanswered_threads": 0,
+  "total_tasks": 14,
+  "completed": 0,
+  "completion_rate": 0.0,
+  "tasks_by_category": {
+    "work": {
+      "total": 8,
+      "completed": 0,
+      "moved": 0
+    },
+    "admin": {
+      "total": 5,
+      "completed": 0,
+      "moved": 0
+    },
+    "communication": {
+      "total": 1,
+      "completed": 0,
+      "moved": 0
+    }
+  },
+  "most_avoided_category": "work",
+  "zero_completion_days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri"
+  ],
+  "total_spend": 430.57,
+  "spend_vs_budget_pct": 48.5,
+  "high_spend_categories": [
+    "food_delivery",
+    "groceries"
+  ],
+  "by_category": {
+    "food_delivery": 110.0,
+    "groceries": 128.7,
+    "subscriptions": 65.98,
+    "dining_out": 49.5,
+    "transport": 8.4,
+    "shopping": 67.99
+  }
+}
