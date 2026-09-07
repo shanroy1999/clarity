@@ -1,0 +1,9 @@
+{
+  "week_start": "2026-08-31",
+  "total_spend": null,
+  "spend_vs_budget_pct": null,
+  "high_spend_categories": [],
+  "by_category": {},
+  "three_month_avg_weekly": 340.57,
+  "note": "No transaction data available for this week. transactions.csv contains April 2026 data only. Email signals show at least 1 food delivery order and 1 delivered package purchase."
+}

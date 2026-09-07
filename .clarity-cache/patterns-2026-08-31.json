@@ -1,0 +1,45 @@
+{
+  "week_start": "2026-08-31",
+  "patterns_detected": [
+    {
+      "type": "avoidance_loop",
+      "severity": "HIGH",
+      "evidence": [
+        "14 tasks open for 145 days since April 13 \u2014 0 completed this week, 0 completed ever",
+        "April snapshot: 18% completion rate, personal/financial tasks moved repeatedly",
+        "August snapshot: completion rate dropped to 0%, all task categories at zero",
+        "Task system effectively abandoned: only tutorial/onboarding tasks remain, none actioned"
+      ],
+      "days_affected": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "historical_frequency": 2,
+      "weeks_consecutive": 20
+    },
+    {
+      "type": "social_withdrawal",
+      "severity": "MEDIUM",
+      "evidence": [
+        "0 emails sent across the entire week \u2014 complete outbound silence",
+        "201 emails received, 6+ meaningful threads unanswered (ICICI account, Google careers, Illinois Tech event)",
+        "April comparison: 4 late-night sends, 11 unanswered threads \u2014 was still sending, even if overextended",
+        "Shift from active-but-overloaded sender to zero-output inbox-watcher"
+      ],
+      "days_affected": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "historical_frequency": 1,
+      "weeks_consecutive": 1
+    }
+  ],
+  "no_patterns_detected": false,
+  "analysis_confidence": "medium"
+}

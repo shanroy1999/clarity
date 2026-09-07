@@ -1,0 +1,50 @@
+{
+  "week_start": "2026-08-31",
+  "total_tasks": 14,
+  "completed": 0,
+  "completion_rate": 0.0,
+  "tasks_by_category": {
+    "financial": {
+      "total": 0,
+      "completed": 0,
+      "overdue": 0,
+      "rescheduled": 0
+    },
+    "personal": {
+      "total": 0,
+      "completed": 0,
+      "overdue": 0,
+      "rescheduled": 0
+    },
+    "communication": {
+      "total": 0,
+      "completed": 0,
+      "overdue": 0,
+      "rescheduled": 0
+    },
+    "work": {
+      "total": 0,
+      "completed": 0,
+      "overdue": 0,
+      "rescheduled": 0
+    },
+    "admin": {
+      "total": 14,
+      "completed": 0,
+      "overdue": 2,
+      "rescheduled": 14
+    }
+  },
+  "most_avoided_category": "admin",
+  "zero_completion_days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri"
+  ],
+  "overdue_count": 2,
+  "rescheduled_count": 14,
+  "days_since_task_added": 145,
+  "note": "All tasks are Todoist onboarding tutorials added 2026-04-13, never completed. Task system not actually in use."
+}

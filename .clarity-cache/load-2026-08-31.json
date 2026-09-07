@@ -1,0 +1,15 @@
+{
+  "week_start": "2026-08-31",
+  "total_load_score": 28,
+  "capacity_exceeded_days": [],
+  "primary_load_driver": "task",
+  "financial_stress_present": false,
+  "load_by_day": {
+    "Mon": 6,
+    "Tue": 6,
+    "Wed": 5,
+    "Thu": 6,
+    "Fri": 5
+  },
+  "summary": "Minimal measurable load this week \u2014 no meetings, no financial data, low active task count \u2014 but the real signal is collapse of output: 0 tasks completed, 0 emails sent across 5 days, contrasting with April's 14-hour meeting week. Backlog accumulated 145 days without resolution."
+}
