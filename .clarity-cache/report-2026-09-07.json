@@ -1,0 +1,13 @@
+{
+  "report_markdown": "## Week of September 7, 2026\n\n**The numbers**: 0 meetings. 201 emails received, 0 sent. 14 tasks open, 0 completed. Your calendar was completely empty this week \u2014 the kind of open space most people say they need \u2014 and you didn't do anything with it.\n\n**The avoidance loop is five months old now.** Your Todoist tasks have April 2026 due dates on them. April. You've been looking at the same 5 financial tasks for 22+ weeks and rescheduling them rather than doing them. The pattern isn't that you forgot \u2014 it's that you've been actively not doing them while they've been right in front of you. When the most overdue category is also the one generating daily alerts from CapitalOne, American Express, Chase, and Experian, that's not disorganisation. That's avoidance of something specific.\n\n**The inbox is now a wall.** 201 emails arrived this week. You sent zero. That's not an inbox \u2014 that's a one-way channel you've stopped engaging with. 14 threads have been waiting more than 3 days for a reply. LinkedIn sent 3 connection requests. None of it got a response. You haven't withdrawn from obligations; you've withdrawn from communication entirely.\n\n**What this looks like from the outside**: someone with a completely clear week who used it to fall further behind. No meetings to blame, no time pressure to point to. Just 7 days of unscheduled time that ended with a worse task backlog, a fuller inbox, and the same financial tasks still sitting there.\n\n**The root cause**: five months of deferred financial decisions have created a feedback loop where avoiding the problem generates more financial alerts, which increases the aversion to looking at the inbox, which makes task completion feel impossible \u2014 and an empty calendar week didn't break the cycle, it just revealed it.",
+  "root_cause": "Five months of deferred financial tasks have created an avoidance loop that now prevents engagement with email, communication, and any task category \u2014 an empty calendar week made the paralysis visible but didn't interrupt it.",
+  "word_count": 299,
+  "patterns_addressed": [
+    "avoidance_loop",
+    "social_withdrawal",
+    "boundary_erosion"
+  ],
+  "quality_score": "passed",
+  "pattern_count": 3,
+  "load_score": 43
+}

@@ -1,0 +1,63 @@
+{
+  "week_start": "2026-09-07",
+  "patterns_detected": [
+    {
+      "type": "avoidance_loop",
+      "severity": "HIGH",
+      "evidence": [
+        "5 financial tasks with April 2026 due dates remain open in September \u2014 22+ weeks overdue",
+        "0% task completion rate this week vs 18% in April",
+        "Financial category: 0/5 tasks completed, 2 moved/rescheduled",
+        "Financial service alerts arriving daily (CapitalOne, AmEx, Chase, Experian, CreditKarma)"
+      ],
+      "days_affected": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "historical_frequency": 2,
+      "weeks_consecutive": 2
+    },
+    {
+      "type": "social_withdrawal",
+      "severity": "MEDIUM",
+      "evidence": [
+        "0 calendar meetings scheduled this entire week \u2014 calendar completely empty",
+        "201 emails received, 0 sent \u2014 no outbound communication",
+        "14 unanswered threads older than 3 days",
+        "LinkedIn invitation emails going unread (3 seen in sample)"
+      ],
+      "days_affected": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "historical_frequency": 1,
+      "weeks_consecutive": 1
+    },
+    {
+      "type": "boundary_erosion",
+      "severity": "LOW",
+      "evidence": [
+        "Emails arriving at 1am, 2am, 3am \u2014 inbox active at all hours",
+        "No inbox management: 201 unread vs 94 in April (115% increase)",
+        "Zero task completions across all 4 tracked weekdays"
+      ],
+      "days_affected": [
+        "Mon",
+        "Tue",
+        "Wed"
+      ],
+      "historical_frequency": 1,
+      "weeks_consecutive": 1
+    }
+  ],
+  "no_patterns_detected": false,
+  "analysis_confidence": "medium"
+}

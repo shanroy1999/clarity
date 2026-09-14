@@ -1,0 +1,15 @@
+{
+  "week_start": "2026-09-07",
+  "total_load_score": 43,
+  "capacity_exceeded_days": [],
+  "primary_load_driver": "task",
+  "financial_stress_present": false,
+  "load_by_day": {
+    "Mon": 8,
+    "Tue": 9,
+    "Wed": 8,
+    "Thu": 9,
+    "Fri": 9
+  },
+  "summary": "A paradoxically low-structure week: zero meetings freed all calendar capacity, yet 0% task completion and 201 unread emails signal paralysis rather than rest."
+}

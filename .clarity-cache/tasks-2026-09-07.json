@@ -1,0 +1,35 @@
+{
+  "week_start": "2026-09-07",
+  "total_tasks": 14,
+  "completed": 0,
+  "completion_rate": 0.0,
+  "tasks_by_category": {
+    "financial": {
+      "total": 5,
+      "completed": 0,
+      "moved": 2
+    },
+    "personal": {
+      "total": 3,
+      "completed": 0,
+      "moved": 1
+    },
+    "work": {
+      "total": 2,
+      "completed": 0,
+      "moved": 0
+    },
+    "admin": {
+      "total": 4,
+      "completed": 0,
+      "moved": 0
+    }
+  },
+  "most_avoided_category": "financial",
+  "zero_completion_days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu"
+  ]
+}
