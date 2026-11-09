@@ -1,0 +1,18 @@
+{
+  "week_start": "2026-11-02",
+  "total_spend": 430.57,
+  "spend_vs_budget_pct": 26.4,
+  "high_spend_categories": [
+    "groceries",
+    "food_delivery"
+  ],
+  "by_category": {
+    "food_delivery": 114.5,
+    "groceries": 128.7,
+    "dining_out": 45.0,
+    "shopping": 67.99,
+    "fitness": 49.99,
+    "subscriptions": 15.99,
+    "transport": 8.4
+  }
+}

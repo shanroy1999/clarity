@@ -1,0 +1,32 @@
+{
+  "week_start": "2026-11-02",
+  "total_tasks": 14,
+  "completion_rate": 0.0,
+  "tasks_by_category": {
+    "personal": {
+      "total": 4,
+      "completed": 0
+    },
+    "admin": {
+      "total": 6,
+      "completed": 0
+    },
+    "work": {
+      "total": 3,
+      "completed": 0
+    },
+    "communication": {
+      "total": 1,
+      "completed": 0
+    }
+  },
+  "most_avoided_category": "admin",
+  "overdue_count": 3,
+  "zero_completion_days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri"
+  ]
+}

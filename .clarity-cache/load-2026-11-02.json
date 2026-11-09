@@ -1,0 +1,21 @@
+{
+  "week_start": "2026-11-02",
+  "total_load_score": 34,
+  "capacity_exceeded_days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri"
+  ],
+  "primary_load_driver": "task",
+  "financial_stress_present": false,
+  "load_by_day": {
+    "Mon": 6,
+    "Tue": 6,
+    "Wed": 6,
+    "Thu": 6,
+    "Fri": 6
+  },
+  "summary": "Zero meeting load this week \u2014 calendar completely clear \u2014 but 14 tasks went untouched and the backlog grew 27% from last week."
+}

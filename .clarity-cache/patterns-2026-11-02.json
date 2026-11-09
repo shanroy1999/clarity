@@ -1,0 +1,48 @@
+{
+  "week_start": "2026-11-02",
+  "patterns_detected": [
+    {
+      "type": "avoidance_loop",
+      "severity": "HIGH",
+      "evidence": [
+        "0% task completion rate across all 5 weekdays (Mon-Fri)",
+        "14 active tasks, 3 overdue with missed due dates",
+        "Task backlog grew from 11 tasks (prior week) to 14 \u2014 27% increase with zero completions",
+        "Admin category: 6 tasks, 0 completed; personal: 4 tasks, 0 completed",
+        "Pattern spans at least 2 consecutive weeks (prior week: 18% completion, now 0%)"
+      ],
+      "days_affected": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "historical_frequency": 2,
+      "weeks_consecutive": 2
+    },
+    {
+      "type": "social_withdrawal",
+      "severity": "MEDIUM",
+      "evidence": [
+        "0 sent emails during the entire week (201 received, 0 replied)",
+        "1 communication task in backlog, 0 completed",
+        "All 201 emails are promotional or automated \u2014 no personal communication received",
+        "0 calendar events: no meetings, calls, or social engagements scheduled"
+      ],
+      "days_affected": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "historical_frequency": 1,
+      "weeks_consecutive": 1
+    }
+  ],
+  "no_patterns_detected": false,
+  "analysis_confidence": "high"
+}
