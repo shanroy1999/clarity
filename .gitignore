@@ -17,3 +17,6 @@ node_modules/
 # Clarity runtime
 .clarity-audit.jsonl
 .env
+
+# Local-only cache — derived signals, never pushed (see CLAUDE.md privacy model)
+.clarity-cache/
